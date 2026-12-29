@@ -1,6 +1,7 @@
 ---
 layout: page
 permalink: /purchase/
+title: ""
 ---
 # Purchase
 
