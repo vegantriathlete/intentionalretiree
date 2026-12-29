@@ -1,0 +1,9 @@
+
+  @include media-query($on-palm) {
+    .footer-col {
+      .site-nav {
+        float: left;
+        position: relative;
+      }
+    }
+  }
